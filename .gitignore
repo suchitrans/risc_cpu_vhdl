@@ -1,0 +1,12 @@
+vivado/*
+!vivado/*.tcl
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+~$*
