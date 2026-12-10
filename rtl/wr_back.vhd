@@ -16,5 +16,5 @@ begin
     wr_back_out <= alu_out when "00",
     wr_data_mem when "01",
     pc_plus4 when "10",
-    x"00000000" when others;
+    (others => '-') when others;
 end architecture;
