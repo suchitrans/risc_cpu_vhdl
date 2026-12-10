@@ -67,6 +67,12 @@ begin
     is_jump   <= '1';
     is_branch <= '0';
 
+    wait for 2 * clock_period;
+    imm_gen <= x"FFFFFFF8";
+
+    wait until rising_edge(clk);
+    is_jump <= '0';
+
     wait;
 
   end process;
