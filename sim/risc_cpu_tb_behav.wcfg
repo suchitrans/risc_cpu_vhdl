@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="risc_cpu_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="risc_cpu_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="158.886 ns"></ZoomEndTime>
+      <Cursor1Time time="51.105 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="293"></NameColumnWidth>
+      <ValueColumnWidth column_width="687"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="12" />
+   <wvobject fp_name="/risc_cpu_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/risc_cpu_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/fetch_inst/curr_pc" type="array">
+      <obj_property name="ElementShortName">curr_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">curr_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="group33" type="group">
+      <obj_property name="label">Fetch</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/fetch_inst/is_zero" type="logic">
+         <obj_property name="ElementShortName">is_zero</obj_property>
+         <obj_property name="ObjectShortName">is_zero</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/fetch_inst/is_branch" type="logic">
+         <obj_property name="ElementShortName">is_branch</obj_property>
+         <obj_property name="ObjectShortName">is_branch</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/fetch_inst/is_jump" type="logic">
+         <obj_property name="ElementShortName">is_jump</obj_property>
+         <obj_property name="ObjectShortName">is_jump</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/fetch_inst/imm_gen" type="array">
+         <obj_property name="ElementShortName">imm_gen[31:0]</obj_property>
+         <obj_property name="ObjectShortName">imm_gen[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/fetch_inst/curr_pc" type="array">
+         <obj_property name="ElementShortName">curr_pc[31:0]</obj_property>
+         <obj_property name="ObjectShortName">curr_pc[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/fetch_inst/pc_plus4" type="array">
+         <obj_property name="ElementShortName">pc_plus4[31:0]</obj_property>
+         <obj_property name="ObjectShortName">pc_plus4[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/fetch_inst/new_pc" type="array">
+         <obj_property name="ElementShortName">new_pc[31:0]</obj_property>
+         <obj_property name="ObjectShortName">new_pc[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/fetch_inst/mux_sel" type="logic">
+         <obj_property name="ElementShortName">mux_sel</obj_property>
+         <obj_property name="ObjectShortName">mux_sel</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group37" type="group">
+      <obj_property name="label">Instr_mem</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/instr_mem_inst/address_index" type="array">
+         <obj_property name="ElementShortName">address_index[7:0]</obj_property>
+         <obj_property name="ObjectShortName">address_index[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/instr_mem_inst/ins" type="array">
+         <obj_property name="ElementShortName">ins[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ins[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/instr_mem_inst/ins_file_s" type="array">
+         <obj_property name="ElementShortName">ins_file_s[0:255][31:0]</obj_property>
+         <obj_property name="ObjectShortName">ins_file_s[0:255][31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group47" type="group">
+      <obj_property name="label">regfile</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/regfile_inst/rs1" type="array">
+         <obj_property name="ElementShortName">rs1[4:0]</obj_property>
+         <obj_property name="ObjectShortName">rs1[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/regfile_inst/rs2" type="array">
+         <obj_property name="ElementShortName">rs2[4:0]</obj_property>
+         <obj_property name="ObjectShortName">rs2[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/regfile_inst/rd" type="array">
+         <obj_property name="ElementShortName">rd[4:0]</obj_property>
+         <obj_property name="ObjectShortName">rd[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/regfile_inst/wr_en" type="logic">
+         <obj_property name="ElementShortName">wr_en</obj_property>
+         <obj_property name="ObjectShortName">wr_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/regfile_inst/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/regfile_inst/wr_data" type="array">
+         <obj_property name="ElementShortName">wr_data[31:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_data[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/regfile_inst/R_rs1" type="array">
+         <obj_property name="ElementShortName">R_rs1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">R_rs1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/regfile_inst/R_rs2" type="array">
+         <obj_property name="ElementShortName">R_rs2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">R_rs2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/regfile_inst/reg_file_s" type="array">
+         <obj_property name="ElementShortName">reg_file_s[0:31][31:0]</obj_property>
+         <obj_property name="ObjectShortName">reg_file_s[0:31][31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group51" type="group">
+      <obj_property name="label">immgen</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/immgen_inst/ins" type="array">
+         <obj_property name="ElementShortName">ins[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ins[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/immgen_inst/ins_sel" type="array">
+         <obj_property name="ElementShortName">ins_sel[1:0]</obj_property>
+         <obj_property name="ObjectShortName">ins_sel[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/immgen_inst/imm_gen" type="array">
+         <obj_property name="ElementShortName">imm_gen[31:0]</obj_property>
+         <obj_property name="ObjectShortName">imm_gen[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group66" type="group">
+      <obj_property name="label">main_control</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/opcode" type="array">
+         <obj_property name="ElementShortName">opcode[6:0]</obj_property>
+         <obj_property name="ObjectShortName">opcode[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/wr_en" type="logic">
+         <obj_property name="ElementShortName">wr_en</obj_property>
+         <obj_property name="ObjectShortName">wr_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/wr_mem_en" type="logic">
+         <obj_property name="ElementShortName">wr_mem_en</obj_property>
+         <obj_property name="ObjectShortName">wr_mem_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/oper2_sel" type="logic">
+         <obj_property name="ElementShortName">oper2_sel</obj_property>
+         <obj_property name="ObjectShortName">oper2_sel</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/is_branch" type="logic">
+         <obj_property name="ElementShortName">is_branch</obj_property>
+         <obj_property name="ObjectShortName">is_branch</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/is_jump" type="logic">
+         <obj_property name="ElementShortName">is_jump</obj_property>
+         <obj_property name="ObjectShortName">is_jump</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/wr_data_sel" type="array">
+         <obj_property name="ElementShortName">wr_data_sel[1:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_data_sel[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/imm_sel" type="array">
+         <obj_property name="ElementShortName">imm_sel[1:0]</obj_property>
+         <obj_property name="ObjectShortName">imm_sel[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/alu_oper_sel" type="array">
+         <obj_property name="ElementShortName">alu_oper_sel[1:0]</obj_property>
+         <obj_property name="ObjectShortName">alu_oper_sel[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/is_r" type="logic">
+         <obj_property name="ElementShortName">is_r</obj_property>
+         <obj_property name="ObjectShortName">is_r</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/is_i" type="logic">
+         <obj_property name="ElementShortName">is_i</obj_property>
+         <obj_property name="ObjectShortName">is_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/is_s" type="logic">
+         <obj_property name="ElementShortName">is_s</obj_property>
+         <obj_property name="ObjectShortName">is_s</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/is_b" type="logic">
+         <obj_property name="ElementShortName">is_b</obj_property>
+         <obj_property name="ObjectShortName">is_b</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/main_control_inst/is_j" type="logic">
+         <obj_property name="ElementShortName">is_j</obj_property>
+         <obj_property name="ObjectShortName">is_j</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group71" type="group">
+      <obj_property name="label">alu_control</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_control_inst/alu_oper_sel" type="array">
+         <obj_property name="ElementShortName">alu_oper_sel[1:0]</obj_property>
+         <obj_property name="ObjectShortName">alu_oper_sel[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_control_inst/ins" type="array">
+         <obj_property name="ElementShortName">ins[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ins[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_control_inst/alu_op" type="array">
+         <obj_property name="ElementShortName">alu_op[1:0]</obj_property>
+         <obj_property name="ObjectShortName">alu_op[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_control_inst/alu_op_s" type="array">
+         <obj_property name="ElementShortName">alu_op_s[1:0]</obj_property>
+         <obj_property name="ObjectShortName">alu_op_s[1:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group80" type="group">
+      <obj_property name="label">ALU</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_inst/alu_op" type="array">
+         <obj_property name="ElementShortName">alu_op[1:0]</obj_property>
+         <obj_property name="ObjectShortName">alu_op[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_inst/R_rs1" type="array">
+         <obj_property name="ElementShortName">R_rs1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">R_rs1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_inst/R_rs2" type="array">
+         <obj_property name="ElementShortName">R_rs2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">R_rs2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_inst/sign_ext_imm" type="array">
+         <obj_property name="ElementShortName">sign_ext_imm[31:0]</obj_property>
+         <obj_property name="ObjectShortName">sign_ext_imm[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_inst/op2_sel" type="logic">
+         <obj_property name="ElementShortName">op2_sel</obj_property>
+         <obj_property name="ObjectShortName">op2_sel</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_inst/alu_out" type="array">
+         <obj_property name="ElementShortName">alu_out[31:0]</obj_property>
+         <obj_property name="ObjectShortName">alu_out[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_inst/is_zero" type="logic">
+         <obj_property name="ElementShortName">is_zero</obj_property>
+         <obj_property name="ObjectShortName">is_zero</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/alu_inst/op2" type="array">
+         <obj_property name="ElementShortName">op2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">op2[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group87" type="group">
+      <obj_property name="label">data_mem</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/data_mem_inst/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/data_mem_inst/wr_mem_en" type="logic">
+         <obj_property name="ElementShortName">wr_mem_en</obj_property>
+         <obj_property name="ObjectShortName">wr_mem_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/data_mem_inst/alu_out" type="array">
+         <obj_property name="ElementShortName">alu_out[9:2]</obj_property>
+         <obj_property name="ObjectShortName">alu_out[9:2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/data_mem_inst/R_rs2" type="array">
+         <obj_property name="ElementShortName">R_rs2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">R_rs2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/data_mem_inst/wr_data_mem" type="array">
+         <obj_property name="ElementShortName">wr_data_mem[31:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_data_mem[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/data_mem_inst/data_mem_file_s" type="array">
+         <obj_property name="ElementShortName">data_mem_file_s[0:255][31:0]</obj_property>
+         <obj_property name="ObjectShortName">data_mem_file_s[0:255][31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group94" type="group">
+      <obj_property name="label">wr_back</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/wr_back_inst/alu_out" type="array">
+         <obj_property name="ElementShortName">alu_out[31:0]</obj_property>
+         <obj_property name="ObjectShortName">alu_out[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/wr_back_inst/wr_data_mem" type="array">
+         <obj_property name="ElementShortName">wr_data_mem[31:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_data_mem[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/wr_back_inst/pc_plus4" type="array">
+         <obj_property name="ElementShortName">pc_plus4[31:0]</obj_property>
+         <obj_property name="ObjectShortName">pc_plus4[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/wr_back_inst/wr_data_sel" type="array">
+         <obj_property name="ElementShortName">wr_data_sel[1:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_data_sel[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/risc_cpu_tb/risc_cpu_inst/wr_back_inst/wr_back_out" type="array">
+         <obj_property name="ElementShortName">wr_back_out[31:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_back_out[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
