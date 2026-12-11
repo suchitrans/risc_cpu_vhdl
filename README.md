@@ -10,7 +10,7 @@ An RV32I-subset processor designed from scratch in VHDL, built version by versio
 - **Reset:** asynchronous, active high, PC = 0x00000000
 - **Tools:** Vivado (simulation and synthesis)
 
-Full specification: [docs/spec_v0.1.md](docs/spec_v0.1.md)
+Full specification: [docs/RISC_New_specification.docx](docs/RISC_New_specification.docx)
 Design notes (block-level worksheet): [docs/design_worksheet_v0.1.pdf](docs/design_worksheet_v0.1.pdf)
 
 ## Structure
