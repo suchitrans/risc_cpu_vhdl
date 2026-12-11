@@ -11,6 +11,7 @@ An RV32I-subset processor designed from scratch in VHDL, built version by versio
 - **Tools:** Vivado (simulation and synthesis)
 
 Full specification: [docs/RISC_New_specification.docx](docs/RISC_New_specification.docx)
+
 Design notes (block-level worksheet): [docs/design_worksheet_v0.1.pdf](docs/design_worksheet_v0.1.pdf)
 
 ## Structure
