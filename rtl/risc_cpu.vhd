@@ -4,17 +4,18 @@ use ieee.numeric_std.all;
 
 entity risc_cpu is
   port (
-    clk : in std_logic;
-    rst : in std_logic
+    clk            : in std_logic;
+    rst            : in std_logic;
+    PC, ALU_OUTPUT : out std_logic_vector(31 downto 0)
   );
 end entity risc_cpu;
 
 architecture rtl of risc_cpu is
   signal ins, imm_gen, pc_plus4, wr_data, R_rs1, R_rs2, alu_out, wr_data_mem : std_logic_vector (31 downto 0);
-  signal curr_pc : std_logic_vector(31 downto 0);
-  signal is_zero, is_branch, is_jump                                                  : std_logic;
-  signal wr_en, wr_mem_en, oper2_sel                                                  : std_logic;
-  signal ins_sel, wr_data_sel, alu_oper_sel, alu_op                                   : std_logic_vector (1 downto 0);
+  signal curr_pc                                                             : std_logic_vector(31 downto 0);
+  signal is_zero, is_branch, is_jump                                         : std_logic;
+  signal wr_en, wr_mem_en, oper2_sel                                         : std_logic;
+  signal ins_sel, wr_data_sel, alu_oper_sel, alu_op                          : std_logic_vector (1 downto 0);
 begin
   fetch_inst : entity work.fetch
     port map
@@ -110,4 +111,6 @@ begin
       wr_data_sel => wr_data_sel,
       wr_back_out => wr_data
     );
+  PC         <= curr_pc;
+  ALU_OUTPUT <= alu_out;
 end architecture;
