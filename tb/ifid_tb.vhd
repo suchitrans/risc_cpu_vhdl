@@ -34,11 +34,15 @@ begin
     wait until falling_edge(clk);
     rst <= '0';
 
-    wait for 50 ns;
+    wait for 45 ns;
     pcplus_4 <= x"1100001c";
     curr_pc  <= x"11000018";
     inst     <= x"11111238";
+    
+    wait for 13 ns;
+    rst <= '1';
     wait;
+    
   end process;
 
 end architecture;
