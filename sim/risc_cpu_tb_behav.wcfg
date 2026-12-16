@@ -10,13 +10,13 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
-      <ZoomEndTime time="158.886 ns"></ZoomEndTime>
-      <Cursor1Time time="51.105 ns"></Cursor1Time>
+      <ZoomStartTime time="35.913 ns"></ZoomStartTime>
+      <ZoomEndTime time="238.514 ns"></ZoomEndTime>
+      <Cursor1Time time="237.113 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
-      <NameColumnWidth column_width="293"></NameColumnWidth>
-      <ValueColumnWidth column_width="687"></ValueColumnWidth>
+      <NameColumnWidth column_width="184"></NameColumnWidth>
+      <ValueColumnWidth column_width="339"></ValueColumnWidth>
    </column_width_setting>
    <WVObjectSize size="12" />
    <wvobject fp_name="/risc_cpu_tb/clk" type="logic">
