@@ -4,11 +4,11 @@ use ieee.numeric_std.all;
 
 entity alu is
   port (
-    alu_op                     : in std_logic_vector (1 downto 0);
-    R_rs1, R_rs2, sign_ext_imm : in std_logic_vector (31 downto 0);
-    op2_sel                    : in std_logic;
-    alu_out                    : out std_logic_vector (31 downto 0);
-    is_zero                    : out std_logic
+    alu_op                              : in std_logic_vector (1 downto 0);
+    R_rs1, R_rs2, sign_ext_imm, curr_pc : in std_logic_vector (31 downto 0);
+    op2_sel, is_branch, is_jump         : in std_logic;
+    alu_out, target_address             : out std_logic_vector (31 downto 0);
+    is_zero, take_target                : out std_logic
   );
 end entity;
 
@@ -29,6 +29,8 @@ begin
 
   is_zero_s <= '1' when alu_out_s = x"00000000" else
     '0';
+  take_target    <= (is_branch and is_zero_s) or is_jump;
+  target_address <= std_logic_vector(unsigned(curr_pc) + unsigned(sign_ext_imm));
 
   alu_out <= alu_out_s;
   is_zero <= is_zero_s;
